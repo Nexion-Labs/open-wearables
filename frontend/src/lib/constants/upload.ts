@@ -8,7 +8,7 @@
  * Files larger than this will use S3 presigned URLs
  * Files smaller will use direct upload through backend
  */
-export const S3_UPLOAD_THRESHOLD = 10 * 1024 * 1024; // 10MB
+export const S3_UPLOAD_THRESHOLD = 1024 * 1024 * 1024; // 1GB
 
 /**
  * Maximum file size allowed for uploads
